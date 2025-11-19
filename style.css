@@ -1,0 +1,90 @@
+/* PAGE BACKGROUND */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to bottom, #fffde7, #ffe082);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTAINER */
+.form-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* FORM CARD */
+form {
+    background: white;
+    padding: 30px;
+    width: 330px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    border-top: 8px solid #fbc02d;
+}
+
+/* LOGO + TITLE */
+.logo-box {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.logo-box img {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+.logo-box h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* LABEL STYLES */
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 12px;
+    color: #333;
+}
+
+/* INPUT FIELDS */
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+    transition: 0.25s;
+}
+
+input:focus {
+    border-color: #f9a825;
+    box-shadow: 0 0 5px rgba(249,168,37,0.5);
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #f9a825;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #f57f17;
+    transform: translateY(-2px);
+}
